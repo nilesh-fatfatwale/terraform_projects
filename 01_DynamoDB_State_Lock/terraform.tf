@@ -11,6 +11,7 @@ terraform {
     dynamodb_table = "terraform-lock-table"
     encrypt = true
   }
+  # make sure this backend s3 block apply after the s3 bucket and dynamodb table
 }
 
 
